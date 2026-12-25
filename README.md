@@ -72,4 +72,3 @@ Run with:
 python silac_ratios_analysis.py
 ```
 
-Figures are written to the working directory as PNG files.
